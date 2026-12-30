@@ -1,0 +1,4 @@
+interface:
+  display_name: "Infraestrutura e Publicação de Apps"
+  short_description: "Planeje custos, publique e verifique seu app na nuvem"
+  default_prompt: "Use $infraestrutura-de-apps para avaliar meu projeto e preparar um plano de publicação com custos e recuperação, sem contratar serviços."
